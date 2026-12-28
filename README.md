@@ -1,4 +1,3 @@
-![](https://komarev.com/ghpvc/?username=DeFida)
 # Hi, I'm Meiirzhan
 
 - swe
